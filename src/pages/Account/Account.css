@@ -1,0 +1,179 @@
+.account__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.account__overdue-banner {
+  margin-bottom: 2rem;
+}
+
+.account__overdue-list {
+  list-style: none;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.account__overdue-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  flex-wrap: wrap;
+}
+
+.account__overdue-cover {
+  width: 48px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.account__overdue-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.account__overdue-item p {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.account__late {
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+.account__fine {
+  color: var(--color-warning) !important;
+  font-weight: 600;
+}
+
+.account__section {
+  margin-bottom: 2.5rem;
+}
+
+.account__section-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.account__rentals {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.account__rental {
+  display: flex;
+  gap: 1.25rem;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.account__rental--late {
+  border-color: rgba(239, 68, 68, 0.4);
+  background: rgba(239, 68, 68, 0.05);
+}
+
+.account__rental-cover {
+  width: 64px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.account__rental-info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.account__rental-info h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+.account__rental-author {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.account__rental-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.account__rental-warning {
+  margin-top: 0.5rem;
+  color: var(--color-error);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.account__rental-ok {
+  margin-top: 0.5rem;
+  color: var(--color-success);
+  font-size: 0.9rem;
+}
+
+.account__rental-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.account__history {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.account__history-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-bg-card);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .account__rental {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .account__rental-actions {
+    width: 100%;
+  }
+
+  .account__rental-actions .btn {
+    flex: 1;
+  }
+}

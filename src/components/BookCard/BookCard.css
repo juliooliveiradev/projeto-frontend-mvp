@@ -1,0 +1,124 @@
+.book-card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.book-card__cover-wrapper {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+}
+
+.book-card__cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.book-card:hover .book-card__cover {
+  transform: scale(1.05);
+}
+
+.book-card__badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.book-card__badge--available {
+  background: rgba(34, 197, 94, 0.9);
+  color: white;
+}
+
+.book-card__badge--unavailable {
+  background: rgba(239, 68, 68, 0.9);
+  color: white;
+}
+
+.book-card__body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.35rem;
+}
+
+.book-card__category {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-primary-light);
+  font-weight: 600;
+}
+
+.book-card__title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+
+.book-card__author {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.book-card__description {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
+  display: -webkit-box;
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0.25rem 0 0.5rem;
+  flex: 1;
+}
+
+.book-card__meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.book-card__rating {
+  color: var(--color-secondary);
+  font-weight: 600;
+}
+
+.book-card__stock {
+  font-weight: 500;
+  color: var(--color-success);
+}
+
+.book-card:has(.book-card__badge--unavailable) .book-card__stock {
+  color: var(--color-error);
+}
+
+.book-card__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.book-card__actions .btn:first-child {
+  flex: 1;
+}
